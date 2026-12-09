@@ -1,10 +1,12 @@
-# Python Project: Personal Expense Analyzer
+# Python Projects involving functools.reduce()
 
-## The challenge:
+## Project 1: Python Projects: Personal Expense Analyzer
+
+### The challenge:
 Create a Python program that analyzes your expenses and tells you how much money you've spent.
 
-### Description
-The program should calculate from a list of purchases from the week using the function ```reduce() ```.
+#### Description
+The program should calculate from a list of purchases from the week using the function ```reduce()```.
 
 The features should include:
 
@@ -14,7 +16,17 @@ The features should include:
 - Calculate average expense
 - Sort expenses from highest to lowest
 
-### Expected Output
+#### The Dataset
+
+    expenses = [
+        {"item": "Groceries", "category": "Food", "amount": 45.50},
+        {"item": "Bus ticket", "category": "Transport", "amount": 5.00},
+        {"item": "Lunch", "category": "Food", "amount": 18.00},
+        {"item": "Book", "category": "Education", "amount": 35.00},
+        {"item": "Uber", "category": "Transport", "amount": 12.50},
+    ]
+
+#### Expected Output
 
 The message should display the following informations:
 
@@ -45,3 +57,47 @@ The message should display the following informations:
 
 Explaining the Code: <a href="personalExpensesAnalyzer.py"><button>The Code</button></a>
 
+<hr>
+
+
+## Project 2: Home Electricity Consumption Analyzer
+
+### The Challenge
+
+Develop a Python program that analyzes household electricity consumption to identify the appliances and rooms that consume the most energy.
+
+The goal is to practice data processing, aggregation, and functional programming concepts, particularly reduce(), while developing a practical solution to a real-life problem.
+
+### Description
+
+A family wants to understand its electricity consumption and identify opportunities to reduce energy usage.
+
+The program must process a dataset containing household appliances, their locations, and their electricity consumption, measured in kilowatt-hours (kWh).
+
+The system must provide the following functionalities:
+
+- Calculate Total Electricity Consumption
+
+- Calculate Consumption per Room
+
+- Identify the Highest-Consuming Appliance
+
+- Calculate Average Consumption
+
+- Sort Consumption Records: highest to lowest
+
+- Calculate Energy Savings (Bonus): Calculate the amount of electricity the household would need to save to reduce its total consumption by 20%.
+
+### Dataset
+
+The system must process the following dataset:
+
+    electricity_usage = [
+        {"appliance": "Laptop", "room": "Office", "kwh": 1.2},
+        {"appliance": "Lamp", "room": "Office", "kwh": 0.3},
+        {"appliance": "Fridge", "room": "Kitchen", "kwh": 2.4},
+        {"appliance": "TV", "room": "Living Room", "kwh": 1.5},
+        {"appliance": "Laptop", "room": "Office", "kwh": 0.8},
+        {"appliance": "Air Conditioner", "room": "Living Room", "kwh": 5.0},
+        {"appliance": "Fridge", "room": "Kitchen", "kwh": 2.4},
+    ]
