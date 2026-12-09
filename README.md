@@ -55,7 +55,7 @@ The message should display the following informations:
     BUS TICKET : 5.0
 
 
-Explaining the Code: <a href="personalExpensesAnalyzer.py"><button>View the Code</button></a>
+Explaining the Code: <button><a href="personalExpensesAnalyzer.py">View the Code</a></button>
 
 <hr>
 
@@ -102,4 +102,4 @@ The system must process the following dataset:
         {"appliance": "Fridge", "room": "Kitchen", "kwh": 2.4},
     ]
 
-<a href="HomeElectricityConsumptionAnalyzer.py"><button>View the Code</button></a>
+<button><a href="HomeElectricityConsumptionAnalyzer.py">View the Code</a></button>
